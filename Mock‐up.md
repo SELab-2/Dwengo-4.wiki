@@ -1,0 +1,1 @@
+Bij de start van dit project hebben we ervoor gekozen om een mock-up te maken. Dit zorgde ervoor dat we bij het ontwikkelen van de frontend alvast een bepaalde richting hadden hoe ons project er ongeveer zou uitzien. Deze mock-up kan [hier](https://www.figma.com/design/A8yBKOe1BxgrV3vTWLLOms/Dwengo?node-id=0-1&p=f) teruggevonden worden.
