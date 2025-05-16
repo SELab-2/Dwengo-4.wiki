@@ -24,15 +24,14 @@ Er zijn 2 mogelijkheden om tot bij het login scherm te komen:
     2. U bent omgeleid naar de login pagina nadat u geregistreerd heeft.
 Enkel bij mogelijkheid 1 zal u een extra stap moeten zetten in het inlogproces. Op het startscherm drukt u op `Leerling` of `Lesgever` en vervolgens drukt u bovenaan op de knop `Inloggen`. Indien u dit correct heeft uitgevoerd, komt u op onderstaande inlogpagina terecht.
 
-| <img src="https://github.com/user-attachments/assets/7cfe2c16-ea69-4073-9fb0-db8a9b14c58d" alt="Inlogpagina lesgever" /> | <img src="https://github.com/user-attachments/assets/7cfe2c16-ea69-4073-9fb0-db8a9b14c58d" alt="Inlogpagina leerling" /> |
-|:--|
+| <img src="https://github.com/user-attachments/assets/7cfe2c16-ea69-4073-9fb0-db8a9b14c58d" alt="Inlogpagina lesgever" /> | <img src="https://github.com/user-attachments/assets/b5b9bdd8-c1d6-4e95-8181-833db5d16f62" alt="Inlogpagina leerling" /> |
+|:--|:--|
 | *Inlogpagina lesgever* | *Inlogpagina leerling* |
 
-
 Bovenstaande pagina is ook meteen het startpunt voor zij waarvoor mogelijkheid 2 van toepassing was. Nu moet u nog simpelweg de correcte informatie invoeren om succesvol in te loggen. Na het inloggen, zal u onderstaande pagina te zien krijgen. Deze pagina zal in het verdere verloop van deze handleiding het *thuisscherm* genoemd worden.
-| <img src="https://github.com/user-attachments/assets/f3f3c95a-6f6d-4f7e-acd9-e4f428590ddd" alt="Thuisscherm" /> |
-|:--|
-| *Thuisscherm* |
+| <img src="https://github.com/user-attachments/assets/f3f3c95a-6f6d-4f7e-acd9-e4f428590ddd" alt="Thuisscherm lesgever" /> | <img src="https://github.com/user-attachments/assets/f836b966-6d57-45fd-b36f-779eb05a365f" alt="Thuisscherm leerling" /> |
+|:--|:--|
+| *Thuisscherm lesgever* | *Thuisscherm leerling* |
 
 ### Uitloggen
 
