@@ -42,11 +42,26 @@ U hebt gedaan wat u wilde op onze site en bent klaar om de site te verlaten? Eer
 | *Uitlogknop* |
 
 ## Leerkrachten
-In deze sectie vindt u meer informatie over wat voor acties leerkrachten kunnen ondernemen en vooral hoe u ze ook kan uitvoeren!
+In deze sectie vindt u meer informatie over wat voor acties leerkrachten kunnen ondernemen en vooral hoe u ze als leerkracht zijnde ook kan uitvoeren!
 
+### Klas aanmaken
+Om opdrachten te geven met Dwengo leerpaden zijn er natuurlijk klassen nodig. Deze moeten uiteraard eerst aangemaakt worden. Een lege klas kan je aanmaken door vanop het thuisscherm te klikken op `Klassen`. Dit brengt je naar een pagina die er afhankelijk van het aantal klassen die u al beheert anders zal uitzien. Indien u nog geen klassen beheert, zal deze pagina er als volgt uitzien.
 
+| <img src="https://github.com/user-attachments/assets/66215a57-3f1b-4d8d-8859-e23abdbeffe4" alt="Klassen pagina zonder klassen" /> |
+|:--|
+| *Klassenoverzicht zonder klassen* |
 
+Indien u wel al klassen beheert zullen deze klassen ook te zien zijn op deze pagina.
+| <img src="https://github.com/user-attachments/assets/8da41ca0-624e-451d-91f1-5ecfa32e991c" alt="Klassen pagina met klassen" /> |
+|:--|
+| *Klassenoverzicht met klassen* |
 
+In beide gevallen kan u een nieuwe klas toevoegen door de naam van de klas in te geven en op `Klas aanmaken` te drukken. Hierna zal deze klas ook in uw overzicht van klassen terechtkomen.
+
+### Uitleg klassenoverzicht
+Het klassenoverzicht kan misschien wat overweldigend lijken voor nieuwe gebruikers. In deze paragraaf wordt wat meer uitleg gegeven bij wat er nu precies allemaal op dit overzicht staat.
+Zoals hierboven vermeld kan je bovenaan deze pagina nieuwe klassen aanmaken. Dit zijn echter nog lege klassen wat betekent dat studenten van deze klas in de realiteit niet automatisch lid zijn van deze digitale tegenhanger. Hiervoor dient de code van de klas. Een student kan deze code gebruiken om een verzoek te sturen om te mogen deelnemen aan deze klas, zie [Lid worden van een klas](###Lid_worden_van_een_klas). Deze verzoeken kunnen dan door de leerkracht behandeld worden, zie [Leerlingverzoeken behandelen](###Leerlingverzoeken_behandelen).
+Het kan natuurlijk ook voorvallen dat u bepaalde klassen beheert in samenwerking met andere leerkrachten. Dit is ook mogelijk op onze website. Leerkracht uitnodigingen dienen hiervoor. Dit zorgt ervoor dat u andere leerkrachten, die ook een account hebben op onze website, kan uitnodigen om samen klassen te beheren, zie [Samenwerken met andere leerkrachten](###samenwerken_met_andere_leerkrachten).
 
 ## Leerlingen
 
