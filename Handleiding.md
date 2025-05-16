@@ -35,6 +35,11 @@ Bovenstaande pagina is ook meteen het startpunt voor zij waarvoor mogelijkheid 2
 | *Thuisscherm lesgever* | *Thuisscherm leerling* |
 
 ### Uitloggen
+U hebt gedaan wat u wilde op onze site en bent klaar om de site te verlaten? Eerst nog die verdraaide uitlogknop vinden. Gelukkig is uitloggen slechts een sinecure op onze website. Rechtsboven vindt u de uitlogknop. Deze ziet er uit zoals op de afbeelding hieronder. 1 druk op de knop is voldoende om uit te loggen.
+
+| <img src="https://github.com/user-attachments/assets/b3c92915-c5ce-448e-83e0-5c512331eaec" alt="Uitlogknop" /> |
+|:--|
+| *Uitlogknop* |
 
 ## Leerkrachten
 In deze sectie vindt u meer informatie over wat voor acties leerkrachten kunnen ondernemen en vooral hoe u ze ook kan uitvoeren!
