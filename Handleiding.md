@@ -63,6 +63,20 @@ Het klassenoverzicht kan misschien wat overweldigend lijken voor nieuwe gebruike
 Zoals hierboven vermeld kan je bovenaan deze pagina nieuwe klassen aanmaken. Dit zijn echter nog lege klassen wat betekent dat studenten van deze klas in de realiteit niet automatisch lid zijn van deze digitale tegenhanger. Hiervoor dient de code van de klas. Een student kan deze code gebruiken om een verzoek te sturen om te mogen deelnemen aan deze klas, zie [Lid worden van een klas](###Lid_worden_van_een_klas). Deze verzoeken kunnen dan door de leerkracht behandeld worden, zie [Leerlingverzoeken behandelen](###Leerlingverzoeken_behandelen).
 Het kan natuurlijk ook voorvallen dat u bepaalde klassen beheert in samenwerking met andere leerkrachten. Dit is ook mogelijk op onze website. Leerkracht uitnodigingen dienen hiervoor. Dit zorgt ervoor dat u andere leerkrachten, die ook een account hebben op onze website, kan uitnodigen om samen klassen te beheren, zie [Samenwerken met andere leerkrachten](###samenwerken_met_andere_leerkrachten).
 
+### Klassenbeheer
+In onderstaande sectie vindt u alle acties die u kan doen voor het actief beheren van uw klas. Dit gaat onder andere over de naam van een klas aanpassen, alsook nieuwe opdrachten maken voor deze klas. U kan al deze acties uitvoeren door naar volgende pagina te gaan. Vanuit de klassenpagina, drukt u op `Beheer` links van de klas die u wil beheren. Zie onderstaande afbeelding.
+
+![image](https://github.com/user-attachments/assets/dd6f74a5-91ae-4aed-a50b-ad899ef0a8a2)
+
+Nadien belandt u op volgende pagina, waarna u alle acties die hieronder besproken worden zal kunnen uitvoeren.
+
+![image](https://github.com/user-attachments/assets/cdf917be-b68f-4c00-9d7f-d46c48839edc)
+
+#### Klasnaam wijzigen
+
+
+
+
 ## Leerlingen
 
 
