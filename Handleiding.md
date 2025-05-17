@@ -78,6 +78,9 @@ Indien u de bovenstaande stappen vanaf [Klassenbeheer](###Klassenbeheer) hebt ge
 #### Klas verwijderen
 Indien u om de een of andere reden een klas wil verwijderen dan kan dit door simpelweg op `Klas Verwijderen` te drukken. Let op, verwijderde klassen kunnen niet gerecupereerd worden.
 
+#### Code klas aanpassen
+Indien u niet tevreden bent met de willekeurig gegenereerde 8-cijferige code van deze klas, dan kan u deze altijd opnieuw laten genereren. 
+Een druk op `Genereer Nieuwe Code` is alles wat u hiervoor hoeft te doen.
 
 
 
