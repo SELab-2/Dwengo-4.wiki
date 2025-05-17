@@ -73,6 +73,11 @@ Nadien belandt u op volgende pagina, waarna u alle acties die hieronder besproke
 ![image](https://github.com/user-attachments/assets/cdf917be-b68f-4c00-9d7f-d46c48839edc)
 
 #### Klasnaam wijzigen
+Indien u de bovenstaande stappen vanaf [Klassenbeheer](###Klassenbeheer) hebt gevolgd, is de naam van een klas bewerken een eitje. Geef de nieuwe naam van de klas in en klik op `Opslaan`. De naam van de klas is nu aangepast.
+
+#### Klas verwijderen
+Indien u om de een of andere reden een klas wil verwijderen dan kan dit door simpelweg op `Klas Verwijderen` te drukken. Let op, verwijderde klassen kunnen niet gerecupereerd worden.
+
 
 
 
