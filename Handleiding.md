@@ -16,10 +16,10 @@ Vervolgens kan u klikken op `Leerling` of `Lesgever`, waarna u bovenaan de pagin
 | *Pagina na het klikken op`Lesgever`* | *Pagina na het klikken op `Leerling`* |
 
 
-Klik nu op registreren. Na het succesvol invullen van uw persoonlijke informatie bent u geregistreerd bij onze website. Na het registreren wordt u doorgestuurd naar de login pagina. Indien u meer informatie wil over inloggen, zie [Inloggen](###Inloggen).
+Klik nu op registreren. Na het succesvol invullen van uw persoonlijke informatie bent u geregistreerd bij onze website. Na het registreren wordt u doorgestuurd naar de login pagina. Indien u meer informatie wil over inloggen, zie [Inloggen](#inloggen).
 
 ### Inloggen
-Om in te loggen is het noodzakelijk dat u al een geregistreerd account bezit. Indien dit niet het geval is, zie [Registreren](###Registreren). 
+Om in te loggen is het noodzakelijk dat u al een geregistreerd account bezit. Indien dit niet het geval is, zie [Registreren](#registreren). 
 Er zijn 2 mogelijkheden om tot bij het login scherm te komen:
     1. U brengt een nieuw bezoek aan onze website en wil vanaf het startscherm inloggen.
     2. U bent omgeleid naar de login pagina nadat u geregistreerd heeft.
@@ -66,8 +66,8 @@ In beide gevallen kan u een nieuwe klas toevoegen door de naam van de klas in te
 
 ### Uitleg klassenoverzicht
 Het klassenoverzicht kan misschien wat overweldigend lijken voor nieuwe gebruikers. In deze paragraaf wordt wat meer uitleg gegeven bij wat er nu precies allemaal op dit overzicht staat.
-Zoals hierboven vermeld kan je bovenaan deze pagina nieuwe klassen aanmaken. Dit zijn echter nog lege klassen wat betekent dat studenten van deze klas in de realiteit niet automatisch lid zijn van deze digitale tegenhanger. Hiervoor dient de code van de klas. Een student kan deze code gebruiken om een verzoek te sturen om te mogen deelnemen aan deze klas, zie [Lid worden van een klas](#lid-worden-van-een-klas). Deze verzoeken kunnen dan door de leerkracht behandeld worden, zie [Leerlingverzoeken behandelen](###Leerlingverzoeken_behandelen).
-Het kan natuurlijk ook voorvallen dat u bepaalde klassen beheert in samenwerking met andere leerkrachten. Dit is ook mogelijk op onze website. Leerkracht uitnodigingen dienen hiervoor. Dit zorgt ervoor dat u andere leerkrachten, die ook een account hebben op onze website, kan uitnodigen om samen klassen te beheren, zie [Samenwerken met andere leerkrachten](###samenwerken_met_andere_leerkrachten).
+Zoals hierboven vermeld kan je bovenaan deze pagina nieuwe klassen aanmaken. Dit zijn echter nog lege klassen wat betekent dat studenten van deze klas in de realiteit niet automatisch lid zijn van deze digitale tegenhanger. Hiervoor dient de code van de klas. Een student kan deze code gebruiken om een verzoek te sturen om te mogen deelnemen aan deze klas, zie [Lid worden van een klas](#lid-worden-van-een-klas). Deze verzoeken kunnen dan door de leerkracht behandeld worden, zie [Leerlingverzoeken beheren](#3-leerlingverzoeken-beheren).
+Het kan natuurlijk ook voorvallen dat u bepaalde klassen beheert in samenwerking met andere leerkrachten. Dit is ook mogelijk op onze website. Leerkracht uitnodigingen dienen hiervoor. Dit zorgt ervoor dat u andere leerkrachten, die ook een account hebben op onze website, kan uitnodigen om samen klassen te beheren, zie [Samenwerken met andere leerkrachten](#samenwerken-met-andere-leerkrachten).
 
 ### Klassenbeheer
 In onderstaande sectie vindt u alle acties die u kan doen voor het actief beheren van uw klas. Dit gaat onder andere over de naam van een klas aanpassen, alsook nieuwe opdrachten maken voor deze klas. U kan al deze acties uitvoeren door naar volgende pagina te gaan. Vanuit de klassenpagina, drukt u op `Beheer` links van de klas die u wil beheren. Zie onderstaande afbeelding.
@@ -83,7 +83,7 @@ Deze pagina kan ook bereikt worden vanaf het thuisscherm. Daarvoor dien je enkel
 ![image](https://github.com/user-attachments/assets/11357981-3e67-4112-b2fc-f46ad371217d)
 
 #### Klasnaam wijzigen
-Indien u de bovenstaande stappen vanaf [Klassenbeheer](###Klassenbeheer) hebt gevolgd, is de naam van een klas bewerken een eitje. Geef de nieuwe naam van de klas in en klik op `Opslaan`. De naam van de klas is nu aangepast.
+Indien u de bovenstaande stappen vanaf [Klassenbeheer](#klassenbeheer) hebt gevolgd, is de naam van een klas bewerken een eitje. Geef de nieuwe naam van de klas in en klik op `Opslaan`. De naam van de klas is nu aangepast.
 
 #### Klas verwijderen
 Indien u om de een of andere reden een klas wil verwijderen dan kan dit door simpelweg op `Klas Verwijderen` te drukken. Let op, verwijderde klassen kunnen niet gerecupereerd worden.
@@ -97,7 +97,7 @@ De motivatie van leerkrachten is nog steeds om leerlingen zaken te laten bijlere
 
 ![image](https://github.com/user-attachments/assets/bc583688-8e1a-41c3-ab7a-37bc506e2728)
 
-Klik vervolgens op `Nieuwe Opdracht`. Standaard wordt de opdracht enkel toegewezen aan de klas die u heeft geselecteerd bij het klassenoverzicht. Om voor meerdere klassen dezelfde opdracht te maken, kan u meerdere klassen aanduiden. Vervolgens kan u een duidelijke titel meegeven aan de opdracht. Hierna kiest u het leerpad waarover u wil dat de opdracht gaat. U kan kiezen uit alle leerpaden die Dwengo aanbiedt, maar ook leerpaden die u zelf heeft gemaakt. Als u meer informatie wil over hoe u zelf leerpaden kan maken, klik dan [hier](###Eigen_leerpaden_maken). Na het kiezen van een leerpad kan u wat meer details geven aan de leerlingen door middel van de beschrijving. Aansluitend hierop zal u moeten bepalen of dit een individuele of een groepsopdracht wordt. Beide gevallen zullen hier besproken worden.
+Klik vervolgens op `Nieuwe Opdracht`. Standaard wordt de opdracht enkel toegewezen aan de klas die u heeft geselecteerd bij het klassenoverzicht. Om voor meerdere klassen dezelfde opdracht te maken, kan u meerdere klassen aanduiden. Vervolgens kan u een duidelijke titel meegeven aan de opdracht. Hierna kiest u het leerpad waarover u wil dat de opdracht gaat. U kan kiezen uit alle leerpaden die Dwengo aanbiedt, maar ook leerpaden die u zelf heeft gemaakt. Als u meer informatie wil over hoe u zelf leerpaden kan maken, klik dan [hier](#eigen-leerpaden-maken). Na het kiezen van een leerpad kan u wat meer details geven aan de leerlingen door middel van de beschrijving. Aansluitend hierop zal u moeten bepalen of dit een individuele of een groepsopdracht wordt. Beide gevallen zullen hier besproken worden.
 ##### Individuele opdracht
 Indien u voor de inviduele opdracht hebt gekozen, krijgt u een gelijkaardig scherm aan het onderstaande te zien.
 
@@ -138,6 +138,39 @@ Vanaf het overzichtscherm voor opdrachten, kan je door op een opdracht te klikke
 ![image](https://github.com/user-attachments/assets/8d0e9e48-b0ca-4b01-9e1f-66f16974572a)
 
 Hier kan je ook terechtkomen door vanaf het thuisscherm op `Opdracht bekijken` te drukken. Om de opdracht dan te bewerken of te verwijderen kan je op de desbetreffende knop drukken.
+
+#### Vragen leerlingen
+Indien u als leerkracht opdrachten aanbiedt aan de leerlingen, is het natuurlijk normaal dat sommigen hier vragen bij hebben. Deze vragen kan u op een centrale plaats terugvinden bij het vragenoverzicht. 
+
+![image](https://github.com/user-attachments/assets/1cc3ff66-a496-4d74-9bd3-bb3e51c2c4f4)
+
+TODO!!!!!!
+
+#### Klas beheren
+In de beheer-tab van een klas is het mogelijk om drie acties te ondernemen.
+
+##### 1) Leerlingen beheren 
+U kan de leerlingen van een klas beheren door op `Bekijk leerlingen` te drukken. Hierbij krijgt u dan een overzicht van welke leerlingen er allemaal in de klas zitten. Het is ook mogelijk om een leerling uit de klas te zetten indien dit van toepassing is.
+
+##### 2) Uitnodigingen samenwerking beheren
+Door op `Leerkracht Uitnodigingen` te drukken kan u al uw uitnodigingen zien. Dit zijn uitnodigingen die andere leerkrachten u gestuurd hebben om samen met hen een klas te beheren. Meer informatie over hoe u zelf zo'n uitnodiging stuurt, vindt u [hier](#samenwerken-met-andere-leerkrachten). U kan deze uitnodigingen aanvaarden om de klas mede te beheren, maar u kan deze ook afwijzen indien dit gewenst is.
+
+##### 3) Leerlingverzoeken beheren
+De `Leerling Verzoeken` knop zal u alle verzoeken van leerlingen die lid willen worden van de klas tonen. Deze verzoeken kan u accepteren om de leerling toe te laten tot de klas of afwijzen. Deze verzoeken werden door de leerlingen zelf gestuurd op basis van de unieke klascode die u gedeeld heeft met de leerling. Deze informatie kan u ook terugvinden door in het klassenoverzicht op `Beheer` te drukken in de `Leerling Join Requests` kolom, zoals in de onderstaande afbeelding aangeduid.
+
+![image](https://github.com/user-attachments/assets/92f79661-7971-4e5d-8d5a-570071d542b6)
+
+### Samenwerken met andere leerkrachten
+Met meerdere leerkrachten een klas beheren wordt zeker ondersteund door onze website. Samenwerken met andere leerkrachten op onze website geeft die leerkrachten de mogelijkheid om ook de desbetreffende klas te beheren en opdrachten voor deze klas te maken en vragen bij deze opdrachten te beantwoorden. Om een leerkracht uit te nodigen druk je op `Beheer` in de kolom `Leerkracht Invites` naast de klas die beheerd mag worden door deze andere leerkracht. 
+
+![image](https://github.com/user-attachments/assets/ae4b8c39-dcde-439a-ad83-7c305c655cac)
+
+Nadien moet je enkel nog maar het e-mailadres van de andere leerkracht ingeven en op `Nodig uit` drukken om een verzoek te versturen. Let op, het ingegeven e-mailadres moet wel het e-mailadres zijn waarmee de andere leerkracht is geregistreerd bij onze website. Dit is dus het e-mailadres waarmee je inlogt.
+
+Zie [hier](#2-uitnodigingen-samenwerking-beheren) als u meer informatie wil over waar u deze uitnodigingen kan terugvinden en wat u hiermee kan doen.
+
+### Leerpaden
+
 
 
 ## Leerlingen
