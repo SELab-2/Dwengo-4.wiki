@@ -41,6 +41,12 @@ U hebt gedaan wat u wilde op onze site en bent klaar om de site te verlaten? Eer
 |:--|
 | *Uitlogknop* |
 
+### Taal website aanpassen
+Indien u de taal van onze website wil aanpassen, kan u rechtsboven in de statusbalk op de vertaalknop drukken. Vervolgens kan u de taal van uw keuze kiezen.
+
+![image](https://github.com/user-attachments/assets/f6e3e36c-8dda-4f1d-a6ee-d4157ceb94f3)
+
+
 ## Leerkrachten
 In deze sectie vindt u meer informatie over wat voor acties leerkrachten kunnen ondernemen en vooral hoe u ze als leerkracht zijnde ook kan uitvoeren!
 
@@ -60,7 +66,7 @@ In beide gevallen kan u een nieuwe klas toevoegen door de naam van de klas in te
 
 ### Uitleg klassenoverzicht
 Het klassenoverzicht kan misschien wat overweldigend lijken voor nieuwe gebruikers. In deze paragraaf wordt wat meer uitleg gegeven bij wat er nu precies allemaal op dit overzicht staat.
-Zoals hierboven vermeld kan je bovenaan deze pagina nieuwe klassen aanmaken. Dit zijn echter nog lege klassen wat betekent dat studenten van deze klas in de realiteit niet automatisch lid zijn van deze digitale tegenhanger. Hiervoor dient de code van de klas. Een student kan deze code gebruiken om een verzoek te sturen om te mogen deelnemen aan deze klas, zie [Lid worden van een klas](###Lid_worden_van_een_klas). Deze verzoeken kunnen dan door de leerkracht behandeld worden, zie [Leerlingverzoeken behandelen](###Leerlingverzoeken_behandelen).
+Zoals hierboven vermeld kan je bovenaan deze pagina nieuwe klassen aanmaken. Dit zijn echter nog lege klassen wat betekent dat studenten van deze klas in de realiteit niet automatisch lid zijn van deze digitale tegenhanger. Hiervoor dient de code van de klas. Een student kan deze code gebruiken om een verzoek te sturen om te mogen deelnemen aan deze klas, zie [Lid worden van een klas](#lid-worden-van-een-klas). Deze verzoeken kunnen dan door de leerkracht behandeld worden, zie [Leerlingverzoeken behandelen](###Leerlingverzoeken_behandelen).
 Het kan natuurlijk ook voorvallen dat u bepaalde klassen beheert in samenwerking met andere leerkrachten. Dit is ook mogelijk op onze website. Leerkracht uitnodigingen dienen hiervoor. Dit zorgt ervoor dat u andere leerkrachten, die ook een account hebben op onze website, kan uitnodigen om samen klassen te beheren, zie [Samenwerken met andere leerkrachten](###samenwerken_met_andere_leerkrachten).
 
 ### Klassenbeheer
@@ -125,7 +131,31 @@ Het is natuurlijk perfect mogelijk om groepen van minder studenten dan de maxima
 
 Ook is het niet nodig dat elke student in een groep zit als de opdracht voor bepaalde studenten niet nodig is.
 Indien u tevreden bent met de gemaakte groepen, kan u gewoon op `Sluiten` drukken. Hierna rest er enkel nog een deadline te kiezen voor de opdracht en op `Opslaan` te drukken. De opdracht zal nu voor elke student die in een groep zit te zien zijn. De opdracht zal ook te zien zijn voor u in het overzicht met alle opdrachten en in uw persoonlijke thuisscherm.
+
+#### Opdracht aanpassen en verwijderen
+Vanaf het overzichtscherm voor opdrachten, kan je door op een opdracht te klikken op deze pagina terecht komen.
+
+![image](https://github.com/user-attachments/assets/8d0e9e48-b0ca-4b01-9e1f-66f16974572a)
+
+Hier kan je ook terechtkomen door vanaf het thuisscherm op `Opdracht bekijken` te drukken. Om de opdracht dan te bewerken of te verwijderen kan je op de desbetreffende knop drukken.
+
+
 ## Leerlingen
+
+### Thuisscherm
+Op het thuisscherm (zie hieronder) vinden leerlingen heel wat informatie. De meest prangende opdrachten worden hier voorgetoond, alsook de klassen waartoe de leerling behoort.
+
+![image](https://github.com/user-attachments/assets/fd7f8927-f743-4c59-a2f9-037c15c741c6)
+
+
+### Klassen 
+Als student zijnde kan u verscheidene acties ondernemen als student zijnde. Deze worden hier opgesomd.
+
+#### Informatie klas tonen
+Op het thuisscherm vindt u alle klassen waar u tot behoort. Als u op `Bekijk klas` drukt, zal u naar een pagina met meer informatie over die klas geleid worden. Op deze pagina vindt u alle opdrachten die u in deze klas moet maken. Aan de rechterkant van het scherm heeft u ook de mogelijkheid om de klas te verlaten. Let op, indien u later toch wee zou willen aansluiten tot deze klas, zal u opnieuw de juiste klascode moeten ingeven, zie [Lid worden van een klas](#lid-worden-van-een-klas).
+
+#### Lid worden van een klas
+Om lid te worden van een klas moet u een door de leerkracht gegeven klascode ingeven. Hiermee stuurt u een verzoek naar de leerkracht om een lid te mogen worden van de desbetreffende klas. Om dit verzoek te sturen, gaat u naar de tab `Klassen` in de statusbalk. Hierna kan u de gekregen klascode ingeven en drukken op `Toegang aanvragen`. Eenmaal de leerkracht uw verzoek heeft geaccepteerd, zal u de klas terugvinden op het thuisscherm en kan u opdrachten krijgen voor deze klas.
 
 
 
