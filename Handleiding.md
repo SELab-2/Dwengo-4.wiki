@@ -212,13 +212,38 @@ Op het thuisscherm (zie hieronder) vinden leerlingen heel wat informatie. De mee
 
 
 ### Klassen 
-Als student zijnde kan u verscheidene acties ondernemen als student zijnde. Deze worden hier opgesomd.
+Als student zijnde kan u verscheidene acties ondernemen. Deze worden hier opgesomd en in meer detail uitgelegd.
 
 #### Informatie klas tonen
 Op het thuisscherm vindt u alle klassen waar u tot behoort. Als u op `Bekijk klas` drukt, zal u naar een pagina met meer informatie over die klas geleid worden. Op deze pagina vindt u alle opdrachten die u in deze klas moet maken. Aan de rechterkant van het scherm heeft u ook de mogelijkheid om de klas te verlaten. Let op, indien u later toch wee zou willen aansluiten tot deze klas, zal u opnieuw de juiste klascode moeten ingeven, zie [Lid worden van een klas](#lid-worden-van-een-klas).
 
 #### Lid worden van een klas
 Om lid te worden van een klas moet u een door de leerkracht gegeven klascode ingeven. Hiermee stuurt u een verzoek naar de leerkracht om een lid te mogen worden van de desbetreffende klas. Om dit verzoek te sturen, gaat u naar de tab `Klassen` in de statusbalk. Hierna kan u de gekregen klascode ingeven en drukken op `Toegang aanvragen`. Eenmaal de leerkracht uw verzoek heeft geaccepteerd, zal u de klas terugvinden op het thuisscherm en kan u opdrachten krijgen voor deze klas.
+
+### Opdrachten
+Een ander groot deel van thuisscherm van een student draait rond de opdrachten. De meest prangende opdrachten worden hier getoond, maar u kan makkelijk op `Opdracht bekijken` klikken om deze opdracht in meer detail te zien. Ook is er de mogelijkheid om alle opdrachten te zien. Dit kan door op `Bekijk alle opdrachten` te klikken alsook door op `Opdrachten` in de statusbalk te drukken. Beide methoden leiden naar onderstaande pagina.
+
+![image](https://github.com/user-attachments/assets/107155bd-ce21-4e0d-a513-d1c2a4f5cb2b)
+
+Op deze pagina kan u alle opdrachten die beschikbaar zijn bekijken. Beginnen aan een opdracht doet u door op `View Learning Path` te drukken bij de opdracht die u wil starten of de opdracht waaraan u wil verder werken. ...
+
+#### Vragen stellen bij een opdracht
+Indien niet alles duidelijk is bij een opdracht, moet u natuurlijk de mogelijkheid hebben om een vraag te stellen. 
+
+#### Gestelde vragen terugvinden
+
+
+#### Antwoorden op een vraag
+
+
+### Leerpaden
+De ijverige student moet natuurlijk ook aan zijn trekken komen, daarom is het mogelijk om ook op eigen houtje leerpaden te doorzoeken en door te nemen.
+
+#### Leerpaden doorzoeken
+Het is heel gemakkelijk om leerpaden te doorzoeken. Druk op `Leerpaden` in de statusbalk. Nu kan u door de leerpaden scrollen op zoek naar een interessant onderwerp. Indien u weet wat u zoekt, kan u ook op de naam van een leerpad zoeken door de naam in de zoekbalk in te geven. Wil u enkel leerpaden in een bepaalde taal zien kan dit door de filter gebruiken. Bent u fan van een bepaalde maker van leerpaden, dan kan u ook filteren op maker.
+
+#### Leerpaden doorlopen
+Een leerpad doorlopen kan je natuurlijk enkel als je een leerpad hebt gevonden. Indien u hier meer informatie over wil, klik [hier](#leerpad-doorlopen). Door op het leerpad te klikken, start u met het doorlopen van dat leerpad. Door op het eerste leerobject of het leerobject waar u de vorige keer geëindigd bent te klikken, kan u de inhoud van het leerobject doornemen. Als u klaar bent met het leerobject, kan u rechtsonderaan klikken op `Volgende: ...` om naar het volgende leerobject te gaan. 
 
 
 
