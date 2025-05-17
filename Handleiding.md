@@ -72,6 +72,10 @@ Nadien belandt u op volgende pagina, waarna u alle acties die hieronder besproke
 
 ![image](https://github.com/user-attachments/assets/cdf917be-b68f-4c00-9d7f-d46c48839edc)
 
+Deze pagina kan ook bereikt worden vanaf het thuisscherm. Daarvoor dien je enkel op `Bekijk klas` te drukken in het dashboard.
+
+![image](https://github.com/user-attachments/assets/11357981-3e67-4112-b2fc-f46ad371217d)
+
 #### Klasnaam wijzigen
 Indien u de bovenstaande stappen vanaf [Klassenbeheer](###Klassenbeheer) hebt gevolgd, is de naam van een klas bewerken een eitje. Geef de nieuwe naam van de klas in en klik op `Opslaan`. De naam van de klas is nu aangepast.
 
@@ -82,6 +86,8 @@ Indien u om de een of andere reden een klas wil verwijderen dan kan dit door sim
 Indien u niet tevreden bent met de willekeurig gegenereerde 8-cijferige code van deze klas, dan kan u deze altijd opnieuw laten genereren. 
 Een druk op `Genereer Nieuwe Code` is alles wat u hiervoor hoeft te doen.
 
+#### Opdrachten aanmaken
+De motivatie van leerkrachten is nog steeds om leerlingen zaken te laten bijleren. Dit kan op onze website 
 
 
 
