@@ -87,10 +87,44 @@ Indien u niet tevreden bent met de willekeurig gegenereerde 8-cijferige code van
 Een druk op `Genereer Nieuwe Code` is alles wat u hiervoor hoeft te doen.
 
 #### Opdrachten aanmaken
-De motivatie van leerkrachten is nog steeds om leerlingen zaken te laten bijleren. Dit kan op onze website 
+De motivatie van leerkrachten is nog steeds om leerlingen zaken te laten bijleren. Dit kan op onze website door opdrachten aan één of meerdere klassen te geven. Een opdracht bevat een Dwengo leerpad dat de leerlingen kunnen volgen. Een nieuwe opdracht aanmaken doet u door in het klassenoverzichtscherm op `Assignments` te drukken. Dit brengt u naar een pagina waarop u alle opdrachten van een klas kan bekijken of een nieuwe opdracht kan maken. 
+
+![image](https://github.com/user-attachments/assets/bc583688-8e1a-41c3-ab7a-37bc506e2728)
+
+Klik vervolgens op `Nieuwe Opdracht`. Standaard wordt de opdracht enkel toegewezen aan de klas die u heeft geselecteerd bij het klassenoverzicht. Om voor meerdere klassen dezelfde opdracht te maken, kan u meerdere klassen aanduiden. Vervolgens kan u een duidelijke titel meegeven aan de opdracht. Hierna kiest u het leerpad waarover u wil dat de opdracht gaat. U kan kiezen uit alle leerpaden die Dwengo aanbiedt, maar ook leerpaden die u zelf heeft gemaakt. Als u meer informatie wil over hoe u zelf leerpaden kan maken, klik dan [hier](###Eigen_leerpaden_maken). Na het kiezen van een leerpad kan u wat meer details geven aan de leerlingen door middel van de beschrijving. Aansluitend hierop zal u moeten bepalen of dit een individuele of een groepsopdracht wordt. Beide gevallen zullen hier besproken worden.
+##### Individuele opdracht
+Indien u voor de inviduele opdracht hebt gekozen, krijgt u een gelijkaardig scherm aan het onderstaande te zien.
+
+![image](https://github.com/user-attachments/assets/d1a05e64-7b7c-4ed1-b7ac-0c0adabb4c85)
+
+Aangezien onze website u flexibiliteit wil bieden en alle leerlingen wil ondersteunen, hebt u nu nog de mogelijkheid om de leerlingen waarvoor deze opdracht bedoeld is te selecteren. Hierdoor kan u andere opdrachten geven aan zij die de leerstof al goed beet hebben en anderen die nog een extra herhaling nodig hebben. U kunt deze opdracht natuurlijk ook voor de hele klas of klassen beschikbaar stellen door elke leerling te selecteren. Leerlingen selecteren doet u door op `Bewerken` te drukken. 
+
+![image](https://github.com/user-attachments/assets/2e9e201a-b851-40bc-922d-0c0c433f4d94)
+
+In dit pop-up scherm kan u dan alle leerlingen kiezen waarvoor de opdracht een vereiste is. Vervolgens drukt u op `Sluiten` als u de leerlingen die u wilde aanduiden heeft aangeduid. Als laatste kiest u nog een deadline voor het einde van de opdracht en kan u op `Opslaan` drukken om de opdracht toe te wijzen aan de geselecteerde leerlingen. De opdracht zal nu te zien zijn bij het overzicht met alle opdrachten van de klas, maar ook op uw persoonlijk thuisscherm.
 
 
+##### Groepsopdracht  
+Indien u een groepsopdracht wil maken, zal u een gelijkaardig scherm te zien krijgen als onderstaand scherm.
 
+![image](https://github.com/user-attachments/assets/67b9482f-2086-46fe-96b2-4c13b41ff4d2)
+
+Hier kan u eerst kiezen wat de maximale groepsgrootte mag zijn. Indien u dit bepaald hebt, klikt u op de knop `Bewerken`. Dit toont u volgend pop-up scherm.
+
+![image](https://github.com/user-attachments/assets/31a62ff2-2d96-4b9a-b240-d8f32d69affa)
+
+Hierbij kan u kiezen hoe u de groepen samenstelt. Een eerste mogelijkheid is om de groepen willekeurig samen te stellen. Dit kan door onderaan dit scherm op `Genereer willekeurige groepen` te drukken. Indien het aantal leerlingen van de klas een veelvoud is van de maximale groepsgrootte, zal elke leerling in een groep belanden. Indien dit niet het geval is, zal er nog manuele actie ondernomen moeten worden. Dit zal hetzelfde principe volgen als de tweede mogelijkheid om groepen samen te stellen. De tweede mogelijkheid is namelijk dat u handmatig de groepen maakt. Dit doet u door de leerlingen te selecteren die u in één groep wil en vervolgens op `Maak groep (X/Y)` te drukken. Dit zal deze leerlingen in één groep plaatsen.
+
+![image](https://github.com/user-attachments/assets/1f9fb981-9fde-405f-9d4d-cfae79c50e3e)
+
+Indien u een groep wil verwijderen, kan u op het vuilbakje van de groep drukken. Dit zorgt ervoor dat de studenten opnieuw gekozen kunnen worden en in een andere groep geplaatst kunnen worden. Wil u één enkele student uit de groep verwijderen, dan zal u op `-` moeten drukken naast de students naam. 
+
+Het is natuurlijk perfect mogelijk om groepen van minder studenten dan de maximale groepsgrootte te maken, zoals te zien is op onderstaande afbeelding. Op deze afbeelding mogen de groepen maximaal drie studenten groot zijn. 
+
+![image](https://github.com/user-attachments/assets/16602dda-7123-4b3e-9ea5-7e3ad02c9c5d)
+
+Ook is het niet nodig dat elke student in een groep zit als de opdracht voor bepaalde studenten niet nodig is.
+Indien u tevreden bent met de gemaakte groepen, kan u gewoon op `Sluiten` drukken. Hierna rest er enkel nog een deadline te kiezen voor de opdracht en op `Opslaan` te drukken. De opdracht zal nu voor elke student die in een groep zit te zien zijn. De opdracht zal ook te zien zijn voor u in het overzicht met alle opdrachten en in uw persoonlijke thuisscherm.
 ## Leerlingen
 
 
