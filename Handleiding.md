@@ -97,7 +97,7 @@ De motivatie van leerkrachten is nog steeds om leerlingen zaken te laten bijlere
 
 ![image](https://github.com/user-attachments/assets/bc583688-8e1a-41c3-ab7a-37bc506e2728)
 
-Klik vervolgens op `Nieuwe Opdracht`. Standaard wordt de opdracht enkel toegewezen aan de klas die u heeft geselecteerd bij het klassenoverzicht. Om voor meerdere klassen dezelfde opdracht te maken, kan u meerdere klassen aanduiden. Vervolgens kan u een duidelijke titel meegeven aan de opdracht. Hierna kiest u het leerpad waarover u wil dat de opdracht gaat. U kan kiezen uit alle leerpaden die Dwengo aanbiedt, maar ook leerpaden die u zelf heeft gemaakt. Als u meer informatie wil over hoe u zelf leerpaden kan maken, klik dan [hier](#eigen-leerpaden-maken). Na het kiezen van een leerpad kan u wat meer details geven aan de leerlingen door middel van de beschrijving. Aansluitend hierop zal u moeten bepalen of dit een individuele of een groepsopdracht wordt. Beide gevallen zullen hier besproken worden.
+Klik vervolgens op `Nieuwe Opdracht`. Standaard wordt de opdracht enkel toegewezen aan de klas die u heeft geselecteerd bij het klassenoverzicht. Om voor meerdere klassen dezelfde opdracht te maken, kan u meerdere klassen aanduiden. Vervolgens kan u een duidelijke titel meegeven aan de opdracht. Hierna kiest u het leerpad waarover u wil dat de opdracht gaat. U kan kiezen uit alle leerpaden die Dwengo aanbiedt, maar ook leerpaden die u zelf heeft gemaakt. Als u meer informatie wil over hoe u zelf leerpaden kan maken, klik dan [hier](#eigen-leerpad-maken). Na het kiezen van een leerpad kan u wat meer details geven aan de leerlingen door middel van de beschrijving. Aansluitend hierop zal u moeten bepalen of dit een individuele of een groepsopdracht wordt. Beide gevallen zullen hier besproken worden.
 ##### Individuele opdracht
 Indien u voor de inviduele opdracht hebt gekozen, krijgt u een gelijkaardig scherm aan het onderstaande te zien.
 
@@ -170,8 +170,38 @@ Nadien moet je enkel nog maar het e-mailadres van de andere leerkracht ingeven e
 Zie [hier](#2-uitnodigingen-samenwerking-beheren) als u meer informatie wil over waar u deze uitnodigingen kan terugvinden en wat u hiermee kan doen.
 
 ### Leerpaden
+Leerpaden zijn een vitaal deel van Dwengo en bijgevolg van onze website. Als leerkracht zijnde kan je door alle leerpaden snuisteren of zelf een nieuw leerpad maken. Beide scenario's zullen hieronder in meer detail besproken worden.
+
+#### Leerpaden doorzoeken
+Om leerpaden te doorzoeken hoeft u enkel maar op `Leerpaden` in de statusbalk te drukken. Daarna kan u onmiddellijk alle leerpaden zien die Dwengo en andere leerkrachten u te bieden hebben. U kan zoeken op naam door de naam van een leerpad in te geven in de zoekbalk als u snel iets wil bekijken in een specifiek leerpad. Het is ook mogelijk om de leerpaden te filteren op taal. Hiervoor dient u enkel op `Filter` te drukken. Deze knop bevindt zich onder de zoekbalk. Het is niet alleen mogelijk om op taal te zoeken maar ook op de maker van leerpaden. Indien uw collega een nieuw leerpad gemaakt heeft en u bent geïnteresseerd, dan is dit een heel handige manier om snel dit leerpad terug te vinden.  
+
+Door op een leerpad te klikken kan u dit leerpad in detail bekijken. Hierbij ziet u dan welke leerobjecten er allemaal deel zijn van dit leerpad en krijgt u al snel een beeld waar dit leerpad specifiek over gaat. 
+
+#### Eigen leerpad aanmaken
+Indien u toch niet het perfecte leerpad vindt of u wil gewoon zelf uw eigen leerpad opstellen, dan kan dat zeker en vast. Eenmaal u in het leerpadenoverzicht zit, kan u rechtsboven op `Leerpad aanmaken` drukken om uw eigen leerpad te beginnen opstellen. 
+
+![image](https://github.com/user-attachments/assets/538e9ec2-8b9f-404c-b417-d884c634d460)
+
+Indien u op deze knop hebt gedrukt, zal u nu op de onderstaande pagina terecht zijn gekomen. 
+
+![image](https://github.com/user-attachments/assets/eb16102a-5200-4574-8280-4eabb7bbd8fc)
+
+Op deze pagina kan u beginnen met het creëren van een eigen leerpad. Eenmaal u een titel en een eventuele beschrijving heeft ingegeven kan u leerobjecten beginnen toevoegen. Druk op `Node toevoegen` om het eerste leerobject van uw leerpad te kiezen. U krijgt vervolgens het volgende scherm te zien.
+
+![image](https://github.com/user-attachments/assets/fba62043-d867-486f-a6de-c9ee76fc216c)
+
+Van hieruit heeft u verschillende mogelijkheden om verder te gaan. U kan een of meerdere leerobjecten kiezen uit een van de bestaande leerpaden of u kan er ook voor kiezen om uw eigen leerobjecten te gebruiken, zie [Eigen leerobject maken](#eigen-leerobject-maken) indien u hier meer informatie over wil. 
+
+- Indien u leerobjecten van bestaande leerpaden wil kiezen, zorgt u ervoor dat de knop `uit leerpaden` is geselecteerd. Nadien kan u zoeken naar het leerpad waaruit u leerobjecten wil halen. Als u een leerpad heeft gevonden, druk dan op `Toon objecten` om de leerobjecten van dit leerpad te tonen. De leerobjecten klappen uit het leerpad, zoals hieronder. Vervolgens drukt u op het leerobject dat u wil toevoegen aan uw leerpad en om het effectief toe te voegen, klikt u op `Leerobject aan pad toevoegen`. Het leerobject zit nu in uw eigen leerpad.
+
+![image](https://github.com/user-attachments/assets/c65b9781-01bf-4b90-850a-2a48ff0b6aa4)
 
 
+- Indien u zelfgemaakte leerobjecten wil toevoegen, zorgt u ervoor dat `uit mijn leerobjecten` is geselecteerd. Nu kan u uw eigen leerobjecten doorzoeken en degene toevoegen die u wil.
+
+Om nog leerobjecten toe te voegen kan u de cursor over een node heen bewegen en op `Voeg hier node toe` klikken. Dit kan u op om het even welke node doen om zelf uw volgorde van de leerobjecten vast te leggen. Indien u later de volgorde van de nodes nog zou willen aanpassen, kan u dit doen door de nodes in de juiste volgorde te verslepen. Dit doet u door de hendel (≡) van een node vast te houden en te slepen naar de positie die u wil. Indien een leerobject toch niet thuishoort in uw leerpad kan u deze node verwijderen door de cursor op de desbetreffende node te houden en op het vuilbakje te klikken.
+
+Als u uiteindelijk tevreden bent met het eindresultaat, kan u op `Opslaan` drukken om dit leerpad op te slaan. Het leerpad zal nu beschikbaar zijn voor u en uw collega's om dit in opdrachten te gebruiken. 
 
 ## Leerlingen
 
