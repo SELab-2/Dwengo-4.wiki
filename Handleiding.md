@@ -193,7 +193,20 @@ Om nog leerobjecten toe te voegen kan u de cursor over een node heen bewegen en 
 
 Als u uiteindelijk tevreden bent met het eindresultaat, kan u op `Opslaan` drukken om dit leerpad op te slaan. Het leerpad zal nu beschikbaar zijn voor u en uw collega's om dit in opdrachten te gebruiken. 
 
-#### Eigen leerobject aanmaken
+#### Eigen leerpaden bewerken en verwijderen
+Indien u nog snel iets wil aanpassen aan een leerpad kan dit door naar `Mijn Leeringhoud` te gaan en te drukken op `Leerpaden`. Hier ziet u al uw zelfgemaakte leerpaden. 
+
+![image](https://github.com/user-attachments/assets/e8e3da52-c22b-4eab-89bd-c9f919481b2d)
+
+Indien u dit leerpad wil bewerken, drukt u op het bewerksymbool. Als u dit leerpad wil verwijderen, kan u op de prullenmand klikken. 
+
+U kan ook uw eigen leerpaden aanpassen door te zoeken tussen alle leerpaden naar uw zelfgemaakt leerpad. Hier kan u dan op hetzelfde symbool drukken om het leerpad te bewerken.
+
+![image](https://github.com/user-attachments/assets/a40f1912-8fd4-4b28-9067-96187bd73b1c)
+
+Dit is enkel mogelijk bij uw eigen leerpaden. Andere leerpaden van andere leerkrachten kan u niet aanpassen.
+
+### Eigen leerobject aanmaken
 Om een eigen leerobject te maken, kan u terecht in het `Mijn Leerinhoud` tabblad. Door hier op `Leerobject Aanmaken` te klikken, start u het proces om een nieuw leerobject aan te maken. Het begin van een het nieuwe leerobject start op de pagina hieronder.
 
 ![image](https://github.com/user-attachments/assets/14a832ee-9630-4791-ac5a-64595635c40f)
