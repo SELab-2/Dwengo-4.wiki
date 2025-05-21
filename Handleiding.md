@@ -187,7 +187,7 @@ Van hieruit heeft u verschillende mogelijkheden om verder te gaan. U kan een of 
 
 ![image](https://github.com/user-attachments/assets/9f09457f-2c59-46c5-a754-2feda135185a)
 
-- Indien u [zelfgemaakte leerobjecten](#eigen-leerobject-aanmaken) wil toevoegen, zorgt u ervoor dat `uit mijn leerobjecten` is geselecteerd. Nu kan u uw eigen leerobjecten doorzoeken en degene toevoegen die u wil. !!!! evaluaties
+- Indien u [zelfgemaakte leerobjecten](#eigen-leerobject-aanmaken) wil toevoegen, zorgt u ervoor dat `uit mijn leerobjecten` is geselecteerd. Nu kan u uw eigen leerobjecten doorzoeken en degene toevoegen die u wil. !!!! transities
 
 Om nog leerobjecten toe te voegen kan u de cursor over een node heen bewegen en op `Voeg hier node toe` klikken. Dit kan u op om het even welke node doen om zelf uw volgorde van de leerobjecten vast te leggen. Indien u later de volgorde van de nodes nog zou willen aanpassen, kan u dit doen door de nodes in de juiste volgorde te verslepen. Dit doet u door de hendel (≡) van een node vast te houden en te slepen naar de positie die u wil. Indien een leerobject toch niet thuishoort in uw leerpad kan u deze node verwijderen door de cursor op de desbetreffende node te houden en op het vuilbakje te klikken.
 
@@ -202,7 +202,27 @@ Hierin kan u wat algemene informatie meegeven zoals een titel en een beschrijvin
 
 ![image](https://github.com/user-attachments/assets/ea3dcb6e-80ee-456e-85e9-012e3f2a62df)
 
-Hierbij kan u kiezen wat voor content het leerobject zal bevatten. In zijn huidige staat hebben we ondersteuning voor HTML (=text/plain) en open en meerkeuzevragen. Later meer hierover. 
+Hierbij kan u kiezen wat voor content het leerobject zal bevatten. In zijn huidige staat hebben we ondersteuning voor HTML (=text/plain) en open en meerkeuzevragen. Later meer hierover. Vervolgens kan u wat meer metadata invoeren over het leerobject. Hierna wordt er nog gevraagd om een inschatting te geven van de moeilijkheidsgraad van het leerobject en hoelang een leerobject duurt. Zoals u kan zien, zijn hier ook nog *geavanceerde instellingen* aanwezig. Indien u hier op klikt, kan u eventuele licenties of copyright claims invullen, alsook de locatie van de content indien uw content ergens anders wordt gehost. Voor de meeste gebruikers zijn dit echter irrelevante instellingen. 
+Tot slot kan u nog kiezen of leerlingen dit leerobject mogen zien en of u dit leerobject al wil kunnen gebruiken in leerpaden. U kan de beschikbaarheid van een leerobject bijvoorbeeld uitzetten als u nog niet helemaal klaar bent en dit later nog zou willen aanpassen. 
+
+Na dit allemaal ingevuld te hebben, kan u zich concentreren op het maken van de effectieve content van het leerobject. Zoals eerder besproken heeft u drie contentmogelijkheden, alle drie zullen ze nu in meer detail besproken worden
+
+1. *text/plain*
+
+   Na het invullen van alle metadata, komt u terecht in een HTML editor. Hierin krijgt u een toolbar ter beschikking waarmee u verschillende opmaken aan uw tekst kan toevoegen. Dit is de beste keuze als u zaken wil uitleggen.
+
+![image](https://github.com/user-attachments/assets/eb83a2d9-db35-4af9-a8a0-271646106d54)
+
+
+2. *EVAL_MULTIPLE_CHOICE*
+
+   Met deze optie zal u een meerkeuzevraag maken. Hierbij kan u de vraag stellen en verschillende antwoordmogelijkheden meegeven. Let op, als u dit object zal gebruiken in een leerpad zal u enkel gebruik kunnen maken van aftakkingen in dat leerpad, zie [Transitiemogelijkheden leerpad](#transitiemogelijkheden-leerpad).
+
+![image](https://github.com/user-attachments/assets/9a274404-c4c3-45ec-8c9c-9755f9bdb972)
+
+3. *EVAL_OPEN_QUESTION*
+
+   Met deze optie kan u een open vraag stellen, waarbij leerlingen zelf een antwoord moeten bedenken. Hierbij hoeft u enkel de vraag te stellen en het correcte antwoord mee te geven. 
 
 ## Leerlingen
 
