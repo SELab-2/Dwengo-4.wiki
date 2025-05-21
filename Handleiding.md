@@ -229,8 +229,7 @@ Na dit allemaal ingevuld te hebben, kan u zich concentreren op het maken van de 
 ### Thuisscherm
 Op het thuisscherm (zie hieronder) vinden leerlingen heel wat informatie. De meest prangende opdrachten worden hier voorgetoond, alsook de klassen waartoe de leerling behoort.
 
-![image](https://github.com/user-attachments/assets/fd7f8927-f743-4c59-a2f9-037c15c741c6)
-
+![image](https://github.com/user-attachments/assets/91cd15b5-b8da-49ba-816f-24297e8cf736)
 
 ### Klassen 
 Als student zijnde kan u verscheidene acties ondernemen. Deze worden hier opgesomd en in meer detail uitgelegd.
@@ -242,20 +241,26 @@ Op het thuisscherm vindt u alle klassen waar u tot behoort. Als u op `Bekijk kla
 Om lid te worden van een klas moet u een door de leerkracht gegeven klascode ingeven. Hiermee stuurt u een verzoek naar de leerkracht om een lid te mogen worden van de desbetreffende klas. Om dit verzoek te sturen, gaat u naar de tab `Klassen` in de statusbalk. Hierna kan u de gekregen klascode ingeven en drukken op `Toegang aanvragen`. Eenmaal de leerkracht uw verzoek heeft geaccepteerd, zal u de klas terugvinden op het thuisscherm en kan u opdrachten krijgen voor deze klas.
 
 ### Opdrachten
-Een ander groot deel van thuisscherm van een student draait rond de opdrachten. De meest prangende opdrachten worden hier getoond, maar u kan makkelijk op `Opdracht bekijken` klikken om deze opdracht in meer detail te zien. Ook is er de mogelijkheid om alle opdrachten te zien. Dit kan door op `Bekijk alle opdrachten` te klikken alsook door op `Opdrachten` in de statusbalk te drukken. Beide methoden leiden naar onderstaande pagina.
+Een ander groot deel van thuisscherm van een student draait rond de opdrachten. De meest prangende opdrachten worden hier getoond, maar u kan makkelijk op `Opdracht bekijken` klikken om deze opdracht in meer detail te zien. 
 
-![image](https://github.com/user-attachments/assets/107155bd-ce21-4e0d-a513-d1c2a4f5cb2b)
+Ook is er de mogelijkheid om alle opdrachten te zien. Dit kan door op `Bekijk alle opdrachten` te klikken alsook door op `Opdrachten` in de statusbalk te drukken.
 
-Op deze pagina kan u alle opdrachten die beschikbaar zijn bekijken. Beginnen aan een opdracht doet u door op `View Learning Path` te drukken bij de opdracht die u wil starten of de opdracht waaraan u wil verder werken. ...
+Beginnen of verder werken aan een opdracht doet u door op het leerpad te drukken. 
+
+![image](https://github.com/user-attachments/assets/9e57c5b1-3cb0-4e00-830c-fbb7c42e8c05)
+
+Dit zorgt ervoor dat u alle leerobjecten van een leerpad zal zien en beginnen aan een leerpad doet u door op om het even welk leerobject te drukken. Meer informatie over hoe u een leerpad kan doorlopen vindt u [hier](#leerpaden-doorlopen).
+
 
 #### Vragen stellen bij een opdracht
-Indien niet alles duidelijk is bij een opdracht, moet u natuurlijk de mogelijkheid hebben om een vraag te stellen. 
+Indien niet alles duidelijk is bij een opdracht, moet u natuurlijk de mogelijkheid hebben om een vraag te stellen. Dit kan door vanaf onderstaande pagina op het vraagteken rechtsbovenaan te drukken.
 
-#### Gestelde vragen terugvinden
+![image](https://github.com/user-attachments/assets/caec84eb-bdae-4adb-938e-3e2fee516db9)
 
+Als u hier op `Stel een nieuwe vraag` drukt, kan u alle nodige informatie meegeven om een vraag te stellen. Vragen kunnen enkel gezien worden door leerkrachten die uw klas beheren en andere groepsleden.
 
-#### Antwoorden op een vraag
-
+#### Gestelde vragen terugvinden en antwoorden
+Indien u benieuwd bent of iemand al heeft gereageerd op uw vraag of de vraag van iemand van uw groepsleden, kan u deze terugvinden door dezelfde acties te ondernemen als wanneer u een vraag zou willen stellen. In plaats van te drukken op `Stel nieuwe vraag`, duidt u simpelweg de vraag aan die u wil bekijken. Dit is ook de manier om op een vraag te antwoorden. U kan antwoorden op reacties van uw leerkracht of u kan ook antwoorden op vragen van teamgenoten. Wij ijveren voor veel samenwerking in de klas en hoe actiever u bent in het beantwoorden van andermans vragen, hoe hoger u zal staan op het [`Leaderboard`](#leaderboard).
 
 ### Leerpaden
 De ijverige student moet natuurlijk ook aan zijn trekken komen, daarom is het mogelijk om ook op eigen houtje leerpaden te doorzoeken en door te nemen.
@@ -264,7 +269,10 @@ De ijverige student moet natuurlijk ook aan zijn trekken komen, daarom is het mo
 Het is heel gemakkelijk om leerpaden te doorzoeken. Druk op `Leerpaden` in de statusbalk. Nu kan u door de leerpaden scrollen op zoek naar een interessant onderwerp. Indien u weet wat u zoekt, kan u ook op de naam van een leerpad zoeken door de naam in de zoekbalk in te geven. Wil u enkel leerpaden in een bepaalde taal zien kan dit door de filter gebruiken. Bent u fan van een bepaalde maker van leerpaden, dan kan u ook filteren op maker.
 
 #### Leerpaden doorlopen
-Een leerpad doorlopen kan je natuurlijk enkel als je een leerpad hebt gevonden. Indien u hier meer informatie over wil, klik [hier](#leerpad-doorlopen). Door op het leerpad te klikken, start u met het doorlopen van dat leerpad. Door op het eerste leerobject of het leerobject waar u de vorige keer geëindigd bent te klikken, kan u de inhoud van het leerobject doornemen. Als u klaar bent met het leerobject, kan u rechtsonderaan klikken op `Volgende: ...` om naar het volgende leerobject te gaan. 
+Een leerpad doorlopen kan je natuurlijk enkel als je een leerpad hebt gevonden. Indien u hier meer informatie over wil, klik [hier](#leerpad-doorlopen). Door op het leerpad te klikken, start u met het doorlopen van dat leerpad. Door op het eerste leerobject of het leerobject waar u de vorige keer geëindigd bent te klikken, kan u de inhoud van het leerobject doornemen. Als u klaar bent met het leerobject, kan u rechtsonderaan klikken op `Volgende: ...` om naar het volgende leerobject te gaan. µ
+
+### Leaderboard
+Onze visie is dat studenten moeten leren samenwerken en elkaar helpen. We proberen hen hierdoor een duwtje in de rug te geven door een leaderboard bij te houden. Hoe actiever studenten zijn met het helpen van andere studenten door op hun vragen te antwoorden, hoe hoger ze op dit scorebord zullen staan. Het leaderboard kan door studenten bekeken worden in het `Leaderboard` tabblad.
 
 
 
