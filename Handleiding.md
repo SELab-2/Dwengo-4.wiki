@@ -188,7 +188,7 @@ Van hieruit heeft u verschillende mogelijkheden om verder te gaan. U kan een of 
 ![image](https://github.com/user-attachments/assets/9f09457f-2c59-46c5-a754-2feda135185a)
 
 - Indien u [zelfgemaakte leerobjecten](#eigen-leerobject-aanmaken) wil toevoegen, zorgt u ervoor dat `uit mijn leerobjecten` is geselecteerd. Nu kan u uw eigen leerobjecten doorzoeken en degene toevoegen die u wil.
-Als u een leerobject toevoegt die een meerkeuzevraag bevat, zal er gewerkt worden met een systeem van transities. Indien u hier meer over wil weten, klik [hier](#transities)
+Als u een leerobject toevoegt die een meerkeuzevraag bevat, zal er gewerkt worden met een systeem van transities. Indien u hier meer over wil weten, klik [hier](#transities).
 
 Om nog leerobjecten toe te voegen kan u de cursor over een node heen bewegen en op `Voeg hier node toe` klikken. Dit kan u op om het even welke node doen om zelf uw volgorde van de leerobjecten vast te leggen. Indien u later de volgorde van de nodes nog zou willen aanpassen, kan u dit doen door de nodes in de juiste volgorde te verslepen. Dit doet u door de hendel (≡) van een node vast te houden en te slepen naar de positie die u wil. Indien een leerobject toch niet thuishoort in uw leerpad kan u deze node verwijderen door de cursor op de desbetreffende node te houden en op het vuilbakje te klikken.
 
@@ -230,7 +230,7 @@ Na dit allemaal ingevuld te hebben, kan u zich concentreren op het maken van de 
 
 2. *EVAL_MULTIPLE_CHOICE*
 
-   Met deze optie zal u een meerkeuzevraag maken. Hierbij kan u de vraag stellen en verschillende antwoordmogelijkheden meegeven. Let op, als u dit object zal gebruiken in een leerpad zal u enkel gebruik kunnen maken van aftakkingen in dat leerpad, zie [Transitiemogelijkheden leerpad](#transitiemogelijkheden-leerpad).
+   Met deze optie zal u een meerkeuzevraag maken. Hierbij kan u de vraag stellen en verschillende antwoordmogelijkheden meegeven. Let op, als u dit object zal gebruiken in een leerpad zal u enkel gebruik kunnen maken van aftakkingen in dat leerpad, zie [Transitiemogelijkheden leerpad](#transities).
 
 ![image](https://github.com/user-attachments/assets/9a274404-c4c3-45ec-8c9c-9755f9bdb972)
 
