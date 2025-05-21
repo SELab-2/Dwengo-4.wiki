@@ -140,29 +140,19 @@ Indien u als leerkracht opdrachten aanbiedt aan de leerlingen, is het natuurlijk
 
 Door op `Bekijk` te drukken kan je de volledige vraag bekijken en reageren indien gewenst. Nadien kan je antwoorden op de vraag en drukken op `Verstuur`.
 
-![image](https://github.com/user-attachments/assets/334f7011-fd8f-4ea4-8142-4953274c30c6)
-
+![image](https://github.com/user-attachments/assets/27620f2f-f01a-451e-8d20-85f2ea93bcd6)
 
 #### Klas beheren
 In de beheer-tab van een klas is het mogelijk om drie acties te ondernemen.
 
-##### 1) Leerlingen beheren 
-U kan de leerlingen van een klas beheren door op `Bekijk leerlingen` te drukken. Hierbij krijgt u dan een overzicht van welke leerlingen er allemaal in de klas zitten. Het is ook mogelijk om een leerling uit de klas te zetten indien dit van toepassing is.
-
-##### 2) Uitnodigingen samenwerking beheren
+##### 1) Uitnodigingen samenwerking beheren
 Door op `Leerkracht Uitnodigingen` te drukken kan u al uw uitnodigingen zien. Dit zijn uitnodigingen die andere leerkrachten u gestuurd hebben om samen met hen een klas te beheren. Meer informatie over hoe u zelf zo'n uitnodiging stuurt, vindt u [hier](#samenwerken-met-andere-leerkrachten). U kan deze uitnodigingen aanvaarden om de klas mede te beheren, maar u kan deze ook afwijzen indien dit gewenst is.
 
-##### 3) Leerlingverzoeken beheren
-De `Leerling Verzoeken` knop zal u alle verzoeken van leerlingen die lid willen worden van de klas tonen. Deze verzoeken kan u accepteren om de leerling toe te laten tot de klas of afwijzen. Deze verzoeken werden door de leerlingen zelf gestuurd op basis van de unieke klascode die u gedeeld heeft met de leerling. Deze informatie kan u ook terugvinden door in het klassenoverzicht op `Beheer` te drukken in de `Leerling Join Requests` kolom, zoals in de onderstaande afbeelding aangeduid.
-
-![image](https://github.com/user-attachments/assets/92f79661-7971-4e5d-8d5a-570071d542b6)
+##### 2) Leerlingverzoeken beheren
+De `Leerling Join Requests` knop zal u alle verzoeken van leerlingen die lid willen worden van de klas tonen. Deze verzoeken kan u accepteren om de leerling toe te laten tot de klas of afwijzen. Deze verzoeken werden door de leerlingen zelf gestuurd op basis van de unieke klascode die u gedeeld heeft met de leerling.
 
 ### Samenwerken met andere leerkrachten
-Met meerdere leerkrachten een klas beheren wordt zeker ondersteund door onze website. Samenwerken met andere leerkrachten op onze website geeft die leerkrachten de mogelijkheid om ook de desbetreffende klas te beheren en opdrachten voor deze klas te maken en vragen bij deze opdrachten te beantwoorden. Om een leerkracht uit te nodigen druk je op `Beheer` in de kolom `Leerkracht Invites` naast de klas die beheerd mag worden door deze andere leerkracht. 
-
-![image](https://github.com/user-attachments/assets/ae4b8c39-dcde-439a-ad83-7c305c655cac)
-
-Nadien moet je enkel nog maar het e-mailadres van de andere leerkracht ingeven en op `Nodig uit` drukken om een verzoek te versturen. Let op, het ingegeven e-mailadres moet wel het e-mailadres zijn waarmee de andere leerkracht is geregistreerd bij onze website. Dit is dus het e-mailadres waarmee je inlogt.
+Met meerdere leerkrachten een klas beheren wordt ondersteund door onze website. Samenwerken met andere leerkrachten op onze website geeft die leerkrachten de mogelijkheid om ook de desbetreffende klas te beheren en opdrachten voor deze klas te maken en vragen bij deze opdrachten te beantwoorden. Om een leerkracht uit te nodigen druk je op `Beheer` van de klas waarvoor je de andere leerkracht wil uitnodigen. Vervolgens gaat u naar het `Manage` tabblad en drukt u op `Leerkracht Uitnodigingen`. Hierin kan u dan het e-mailadres van de andere leerkracht ingeven om deze een uitnodiging te sturen. Let op, u moet het e-mailadres gebruiken waarmee de leerkracht is geregistreerd bij onze website. Dit is dus het mailadres waarmee ingelogd wordt. 
 
 Zie [hier](#2-uitnodigingen-samenwerking-beheren) als u meer informatie wil over waar u deze uitnodigingen kan terugvinden en wat u hiermee kan doen.
 
@@ -177,28 +167,42 @@ Door op een leerpad te klikken kan u dit leerpad in detail bekijken. Hierbij zie
 #### Eigen leerpad aanmaken
 Indien u toch niet het perfecte leerpad vindt of u wil gewoon zelf uw eigen leerpad opstellen, dan kan dat zeker en vast. Eenmaal u in het leerpadenoverzicht zit, kan u rechtsboven op `Leerpad aanmaken` drukken om uw eigen leerpad te beginnen opstellen. 
 
-![image](https://github.com/user-attachments/assets/538e9ec2-8b9f-404c-b417-d884c634d460)
+![image](https://github.com/user-attachments/assets/77429014-5d4a-4505-a14f-a27589e8ecab)
 
-Indien u op deze knop hebt gedrukt, zal u nu op de onderstaande pagina terecht zijn gekomen. 
+U kan ook uw eigen leerpad maken vanuit het tabblad `Mijn Leerinhoud`. Indien u hier op `Leerpaden` drukt, krijgt u ook de mogelijkheid te zien om een leerpad aan te maken.
 
-![image](https://github.com/user-attachments/assets/eb16102a-5200-4574-8280-4eabb7bbd8fc)
+![image](https://github.com/user-attachments/assets/52c951c6-0791-4569-90d5-fd7be642a928)
+
+Indien u via één van beide manieren een nieuw leerpad wil aanmaken, komt u op de volgende pagina.
+
+![image](https://github.com/user-attachments/assets/fe9e04e2-cbea-44bb-862d-ccde5516ebbc)
 
 Op deze pagina kan u beginnen met het creëren van een eigen leerpad. Eenmaal u een titel en een eventuele beschrijving heeft ingegeven kan u leerobjecten beginnen toevoegen. Druk op `Node toevoegen` om het eerste leerobject van uw leerpad te kiezen. U krijgt vervolgens het volgende scherm te zien.
 
-![image](https://github.com/user-attachments/assets/fba62043-d867-486f-a6de-c9ee76fc216c)
+![image](https://github.com/user-attachments/assets/373afe97-2def-457b-9079-c055c44b9970)
 
-Van hieruit heeft u verschillende mogelijkheden om verder te gaan. U kan een of meerdere leerobjecten kiezen uit een van de bestaande leerpaden of u kan er ook voor kiezen om uw eigen leerobjecten te gebruiken, zie [Eigen leerobject maken](#eigen-leerobject-maken) indien u hier meer informatie over wil. 
+Van hieruit heeft u verschillende mogelijkheden om verder te gaan. U kan een of meerdere leerobjecten kiezen uit een van de bestaande leerpaden of u kan er ook voor kiezen om uw eigen leerobjecten te gebruiken, zie [Eigen leerobject maken](#eigen-leerobject-aanmaken) indien u hier meer informatie over wil. 
 
 - Indien u leerobjecten van bestaande leerpaden wil kiezen, zorgt u ervoor dat de knop `uit leerpaden` is geselecteerd. Nadien kan u zoeken naar het leerpad waaruit u leerobjecten wil halen. Als u een leerpad heeft gevonden, druk dan op `Toon objecten` om de leerobjecten van dit leerpad te tonen. De leerobjecten klappen uit het leerpad, zoals hieronder. Vervolgens drukt u op het leerobject dat u wil toevoegen aan uw leerpad en om het effectief toe te voegen, klikt u op `Leerobject aan pad toevoegen`. Het leerobject zit nu in uw eigen leerpad.
 
-![image](https://github.com/user-attachments/assets/c65b9781-01bf-4b90-850a-2a48ff0b6aa4)
+![image](https://github.com/user-attachments/assets/9f09457f-2c59-46c5-a754-2feda135185a)
 
-
-- Indien u zelfgemaakte leerobjecten wil toevoegen, zorgt u ervoor dat `uit mijn leerobjecten` is geselecteerd. Nu kan u uw eigen leerobjecten doorzoeken en degene toevoegen die u wil.
+- Indien u [zelfgemaakte leerobjecten](#eigen-leerobject-aanmaken) wil toevoegen, zorgt u ervoor dat `uit mijn leerobjecten` is geselecteerd. Nu kan u uw eigen leerobjecten doorzoeken en degene toevoegen die u wil. !!!! evaluaties
 
 Om nog leerobjecten toe te voegen kan u de cursor over een node heen bewegen en op `Voeg hier node toe` klikken. Dit kan u op om het even welke node doen om zelf uw volgorde van de leerobjecten vast te leggen. Indien u later de volgorde van de nodes nog zou willen aanpassen, kan u dit doen door de nodes in de juiste volgorde te verslepen. Dit doet u door de hendel (≡) van een node vast te houden en te slepen naar de positie die u wil. Indien een leerobject toch niet thuishoort in uw leerpad kan u deze node verwijderen door de cursor op de desbetreffende node te houden en op het vuilbakje te klikken.
 
 Als u uiteindelijk tevreden bent met het eindresultaat, kan u op `Opslaan` drukken om dit leerpad op te slaan. Het leerpad zal nu beschikbaar zijn voor u en uw collega's om dit in opdrachten te gebruiken. 
+
+#### Eigen leerobject aanmaken
+Om een eigen leerobject te maken, kan u terecht in het `Mijn Leerinhoud` tabblad. Door hier op `Leerobject Aanmaken` te klikken, start u het proces om een nieuw leerobject aan te maken. Het begin van een het nieuwe leerobject start op de pagina hieronder.
+
+![image](https://github.com/user-attachments/assets/14a832ee-9630-4791-ac5a-64595635c40f)
+
+Hierin kan u wat algemene informatie meegeven zoals een titel en een beschrijving. Vervolgens krijgt u de volgende pagina te zien.
+
+![image](https://github.com/user-attachments/assets/ea3dcb6e-80ee-456e-85e9-012e3f2a62df)
+
+Hierbij kan u kiezen wat voor content het leerobject zal bevatten. In zijn huidige staat hebben we ondersteuning voor HTML (=text/plain) en open en meerkeuzevragen. Later meer hierover. 
 
 ## Leerlingen
 
