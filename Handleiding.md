@@ -187,7 +187,8 @@ Van hieruit heeft u verschillende mogelijkheden om verder te gaan. U kan een of 
 
 ![image](https://github.com/user-attachments/assets/9f09457f-2c59-46c5-a754-2feda135185a)
 
-- Indien u [zelfgemaakte leerobjecten](#eigen-leerobject-aanmaken) wil toevoegen, zorgt u ervoor dat `uit mijn leerobjecten` is geselecteerd. Nu kan u uw eigen leerobjecten doorzoeken en degene toevoegen die u wil. !!!! transities
+- Indien u [zelfgemaakte leerobjecten](#eigen-leerobject-aanmaken) wil toevoegen, zorgt u ervoor dat `uit mijn leerobjecten` is geselecteerd. Nu kan u uw eigen leerobjecten doorzoeken en degene toevoegen die u wil.
+Als u een leerobject toevoegt die een meerkeuzevraag bevat, zal er gewerkt worden met een systeem van transities. Indien u hier meer over wil weten, klik [hier](#transities)
 
 Om nog leerobjecten toe te voegen kan u de cursor over een node heen bewegen en op `Voeg hier node toe` klikken. Dit kan u op om het even welke node doen om zelf uw volgorde van de leerobjecten vast te leggen. Indien u later de volgorde van de nodes nog zou willen aanpassen, kan u dit doen door de nodes in de juiste volgorde te verslepen. Dit doet u door de hendel (≡) van een node vast te houden en te slepen naar de positie die u wil. Indien een leerobject toch niet thuishoort in uw leerpad kan u deze node verwijderen door de cursor op de desbetreffende node te houden en op het vuilbakje te klikken.
 
@@ -236,6 +237,17 @@ Na dit allemaal ingevuld te hebben, kan u zich concentreren op het maken van de 
 3. *EVAL_OPEN_QUESTION*
 
    Met deze optie kan u een open vraag stellen, waarbij leerlingen zelf een antwoord moeten bedenken. Hierbij hoeft u enkel de vraag te stellen en het correcte antwoord mee te geven. 
+
+### Transities
+Bij het toevoegen van een leerobject met meerkeuzevragen, wordt er gewerkt met een systeem van aftakkingen. Dit zorgt ervoor dat leerlingen andere leerobjecten zullen zien op basis van hun antwoorden. Indien u een meerkeuzevraag toevoegt, krijgt u het onderstaande scherm te zien.
+
+![image](https://github.com/user-attachments/assets/905947cb-7378-4e6e-87c7-2043137587fd)
+
+Door op `Maak hier je Branches` te drukken kan u nieuwe takken toevoegen. Per antwoordmogelijkheid heeft u de keuze om een volledig nieuw leerpad met leerobjecten te maken. In een vertakking is het natuurlijk ook mogelijk om nieuwe meerkeuzevragen te stellen om een hele test op te stellen.
+
+![image](https://github.com/user-attachments/assets/0fb8c675-c1e0-4309-971d-5fae637e8406)
+
+![image](https://github.com/user-attachments/assets/98004ab0-55f4-4050-8b47-2563ff541eba)
 
 ## Leerlingen
 
