@@ -26,7 +26,7 @@ Er zijn 2 mogelijkheden om tot bij het login scherm te komen:
 Enkel bij mogelijkheid 1 zal u een extra stap moeten zetten in het inlogproces. U hoeft enkel op `Leerling` of `Lesgever` te drukken en vanzelf komt u bij het inlogscherm terecht.
 
 Dit is ook meteen het startpunt voor zij waarvoor mogelijkheid 2 van toepassing was. Nu moet u nog simpelweg de correcte informatie invoeren om succesvol in te loggen. Na het inloggen, zal u onderstaande pagina te zien krijgen. Deze pagina zal in het verdere verloop van deze handleiding het *thuisscherm* genoemd worden.
-| <img src="https://github.com/user-attachments/assets/e54db4b3-c8bf-45a6-a65c-26d5ed8def16" alt="Thuisscherm lesgever" /> | <img src="https://github.com/user-attachments/assets/e6eeb704-8a0c-433c-9e05-d95f94629f12" alt="Thuisscherm leerling" /> |
+| <img src="https://github.com/user-attachments/assets/4dde8106-04bb-4c11-ada9-153c24b845ea" alt="Thuisscherm lesgever" /> | <img src="https://github.com/user-attachments/assets/8997e3f1-e7f2-4dcc-9387-a30e21254166" alt="Thuisscherm leerling" /> |
 |:--|:--|
 | *Thuisscherm lesgever* | *Thuisscherm leerling* |
 
@@ -89,7 +89,7 @@ Een druk op `Genereer Nieuwe Code` is alles wat u hiervoor hoeft te doen.
 #### Opdrachten aanmaken
 De motivatie van leerkrachten is nog steeds om leerlingen zaken te laten bijleren. Dit kan op onze website door opdrachten aan één of meerdere klassen te geven. Een opdracht bevat een Dwengo leerpad dat de leerlingen kunnen volgen. Een nieuwe opdracht aanmaken doet u door in het klassenoverzichtscherm op `Assignments` te drukken. Dit brengt u naar een pagina waarop u alle opdrachten van een klas kan bekijken of een nieuwe opdracht kan maken. 
 
-![image](https://github.com/user-attachments/assets/bc583688-8e1a-41c3-ab7a-37bc506e2728)
+![image](https://github.com/user-attachments/assets/a36a248c-5d6b-4227-9080-72dcca7e90fb)
 
 Klik vervolgens op `Nieuwe Opdracht`. Standaard wordt de opdracht enkel toegewezen aan de klas die u heeft geselecteerd bij het klassenoverzicht. Om voor meerdere klassen dezelfde opdracht te maken, kan u meerdere klassen aanduiden. Vervolgens kan u een duidelijke titel meegeven aan de opdracht. Hierna kiest u het leerpad waarover u wil dat de opdracht gaat. U kan kiezen uit alle leerpaden die Dwengo aanbiedt, maar ook leerpaden die u zelf heeft gemaakt. Als u meer informatie wil over hoe u zelf leerpaden kan maken, klik dan [hier](#eigen-leerpad-maken). Na het kiezen van een leerpad kan u wat meer details geven aan de leerlingen door middel van de beschrijving. Aansluitend hierop zal u moeten bepalen of dit een individuele of een groepsopdracht wordt. Beide gevallen zullen hier besproken worden.
 ##### Individuele opdracht
@@ -124,21 +124,24 @@ Het is natuurlijk perfect mogelijk om groepen van minder studenten dan de maxima
 ![image](https://github.com/user-attachments/assets/16602dda-7123-4b3e-9ea5-7e3ad02c9c5d)
 
 Ook is het niet nodig dat elke student in een groep zit als de opdracht voor bepaalde studenten niet nodig is.
-Indien u tevreden bent met de gemaakte groepen, kan u gewoon op `Sluiten` drukken. Hierna rest er enkel nog een deadline te kiezen voor de opdracht en op `Opslaan` te drukken. De opdracht zal nu voor elke student die in een groep zit te zien zijn. De opdracht zal ook te zien zijn voor u in het overzicht met alle opdrachten en in uw persoonlijke thuisscherm.
+Indien u tevreden bent met de gemaakte groepen, kan u gewoon op `Sluiten` drukken. Hierna rest er enkel nog een deadline te kiezen voor de opdracht en op `Opslaan` te drukken. De opdracht zal nu voor elke student die in een groep zit te zien zijn. De opdracht zal ook te zien zijn voor u in de tab `Opdrachten` met en in uw persoonlijke thuisscherm.
 
 #### Opdracht aanpassen en verwijderen
-Vanaf het overzichtscherm voor opdrachten, kan je door op een opdracht te klikken op deze pagina terecht komen.
+Vanaf de tab voor opdrachten, kan je door op `Bekijk opdracht` te klikken op deze pagina terecht komen.
 
-![image](https://github.com/user-attachments/assets/8d0e9e48-b0ca-4b01-9e1f-66f16974572a)
+![image](https://github.com/user-attachments/assets/da391751-f135-4497-a1e6-f4eda32abb4a)
 
 Hier kan je ook terechtkomen door vanaf het thuisscherm op `Opdracht bekijken` te drukken. Om de opdracht dan te bewerken of te verwijderen kan je op de desbetreffende knop drukken.
 
 #### Vragen leerlingen
 Indien u als leerkracht opdrachten aanbiedt aan de leerlingen, is het natuurlijk normaal dat sommigen hier vragen bij hebben. Deze vragen kan u op een centrale plaats terugvinden bij het vragenoverzicht. 
 
-![image](https://github.com/user-attachments/assets/1cc3ff66-a496-4d74-9bd3-bb3e51c2c4f4)
+![image](https://github.com/user-attachments/assets/0fab1391-4aee-44ae-804b-4f54686736e7)
 
-TODO!!!!!!
+Door op `Bekijk` te drukken kan je de volledige vraag bekijken en reageren indien gewenst. Nadien kan je antwoorden op de vraag en drukken op `Verstuur`.
+
+![image](https://github.com/user-attachments/assets/334f7011-fd8f-4ea4-8142-4953274c30c6)
+
 
 #### Klas beheren
 In de beheer-tab van een klas is het mogelijk om drie acties te ondernemen.
